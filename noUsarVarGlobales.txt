@@ -1,0 +1,10 @@
+variables globales: 
+Aunque se pueden usar, generalmente se recomienda limitar el uso de variables globales porque:
+Pueden hacer que el código sea más difícil de entender y mantener.
+Pueden causar efectos secundarios inesperados.
+Dificultan la modularidad y las pruebas unitarias.
+Alternativas:
+Pasar variables como argumentos de funciones.
+Usar clases y atributos de clase.
+Utilizar closures o funciones anidadas.
+Uso en módulos: Las variables globales pueden ser útiles para configuraciones a nivel de módulo.
